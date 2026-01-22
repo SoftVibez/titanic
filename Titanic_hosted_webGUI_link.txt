@@ -1,0 +1,6 @@
+Name: Ogundele Emmanuel
+Matric Number: 23CG034110
+Algorithm Used: Logistic Regression
+Model Persistence: Pickle
+Live URL:
+GitHub Repo: 
